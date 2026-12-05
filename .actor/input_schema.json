@@ -6,6 +6,7 @@
     "storeUrls": {
       "title": "Storefront Base URLs",
       "type": "array",
+      "description": "List of Shopify or e-commerce storefront base URLs to extract product prices and discounts from.",
       "editor": "stringList",
       "prefill": [
         "https://www.allbirds.com"
