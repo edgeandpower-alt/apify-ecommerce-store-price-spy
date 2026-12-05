@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "ecommerce-store-price-spy",
+  "title": "E-Commerce Competitor Product & Price Catalog Spy",
+  "description": "Extract competitor storefront SKUs, retail prices, compare-at discounts, stock availability, and product URLs into clean Excel/CSV.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile"
+}
